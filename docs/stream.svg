@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 306" width="888" height="306" role="img">
+<title>First alarm at clip 42 in the synthetic stream</title>
+<desc>Log wealth crosses the threshold of 3.507 at the sixth consecutive D outcome.</desc>
+<rect width="888" height="306" rx="14" fill="#f7f9fb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="27" y="31" text-anchor="start" font-size="18" font-weight="700" fill="#142d40">M4 log wealth</text>
+<text x="851" y="31" text-anchor="end" font-size="15" font-weight="400" fill="#455a6a">Synthetic stream</text>
+<path d="M62 234.0 L846 234.0" fill="none" stroke="#dce4e9" stroke-dasharray="none"/>
+<text x="49" y="239.0" text-anchor="end" font-size="15" font-weight="400" fill="#455a6a">0</text>
+<path d="M62 162.0 L846 162.0" fill="none" stroke="#dce4e9" stroke-dasharray="none"/>
+<text x="49" y="167.0" text-anchor="end" font-size="15" font-weight="400" fill="#455a6a">10</text>
+<path d="M62 90.0 L846 90.0" fill="none" stroke="#dce4e9" stroke-dasharray="none"/>
+<text x="49" y="95.0" text-anchor="end" font-size="15" font-weight="400" fill="#455a6a">20</text>
+<path d="M62 54.0 L846 54.0" fill="none" stroke="#dce4e9" stroke-dasharray="none"/>
+<text x="49" y="59.0" text-anchor="end" font-size="15" font-weight="400" fill="#455a6a">25</text>
+<path d="M62 249 L62 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="62" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">0</text>
+<path d="M174 249 L174 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="174" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">8</text>
+<path d="M286 249 L286 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="286" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">16</text>
+<path d="M398 249 L398 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="398" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">24</text>
+<path d="M510 249 L510 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="510" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">32</text>
+<path d="M622 249 L622 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="622" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">40</text>
+<path d="M734 249 L734 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="734" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">48</text>
+<path d="M846 249 L846 254" fill="none" stroke="#a5b4c1" stroke-dasharray="none"/>
+<text x="846" y="271" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">56</text>
+<text x="454" y="295" text-anchor="middle" font-size="15" font-weight="400" fill="#455a6a">Clip number</text>
+<path d="M62 208.75 L846 208.75" fill="none" stroke="#a0410d" stroke-dasharray="6 4"/>
+<text x="68" y="198.75" text-anchor="start" font-size="15" font-weight="400" fill="#9b3d0a">Alarm threshold  3.507</text>
+<polyline fill="none" stroke="#086d70" stroke-width="3.2" stroke-linejoin="round" points="62,234.0 76,234.03 90,234.84 104,234.93 118,235.23 132,235.33 146,235.36 160,235.43 174,235.48 188,235.49 202,235.54 216,235.56 230,235.57 244,235.61 258,235.62 272,235.63 286,235.67 300,236.15 314,236.2 328,236.39 342,236.45 356,236.47 370,236.53 384,236.56 398,236.58 412,236.62 426,236.63 440,236.64 454,236.67 468,236.69 482,236.69 496,236.74 510,237.29 524,237.35 538,237.57 552,237.64 566,237.66 580,237.63 594,236.02 608,232.43 622,226.22 636,217.81 650,208.18 664,198.04 678,187.63 692,177.08 706,166.47 720,155.8 734,145.14 748,134.47 762,123.8 776,113.13 790,102.47 804,91.8 818,81.13 832,70.46 846,59.8"/>
+<path d="M650 200.18 L650 139" fill="none" stroke="#9b3d0a" stroke-dasharray="none"/>
+<path d="M650 139 L628 139" fill="none" stroke="#9b3d0a" stroke-dasharray="none"/>
+<circle cx="650" cy="208.18" r="6.5" stroke="white" stroke-width="2" fill="#b34c0b"/>
+<text x="619" y="145" text-anchor="end" font-size="18" font-weight="700" fill="#812e09">First alarm at clip 42</text>
+</g></svg>
