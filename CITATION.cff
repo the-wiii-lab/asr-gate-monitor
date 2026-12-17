@@ -4,7 +4,7 @@ title: "ASR Gate Monitor"
 type: software
 version: "0.1.0"
 license: MIT
-repository-code: "https://github.com/the-wiii-lab/asr-gate-monitor-release"
+repository-code: "https://github.com/the-wiii-lab/asr-gate-monitor"
 abstract: "A Rust implementation of M4 for sequential monitoring of pre-decoder speech recognition gates. Includes paired synthetic experiments and a linear programming check."
 authors:
   - family-names: Pham

@@ -57,7 +57,7 @@ For a quick check, pass an uppercase sequence to the example.
 cargo run --quiet --locked --offline --example stream -- LBHLBHDD
 ```
 
-From a neighboring Rust project, run `cargo add asr-gate-monitor --path ../asr-gate-monitor-release`. Adjust the path if you cloned the repository elsewhere. Replace the illustrative bounds with [your calibration bounds](REPRODUCING.md#calibration-and-alarms).
+From a neighboring Rust project, run `cargo add asr-gate-monitor --path ../asr-gate-monitor`. Adjust the path if you cloned the repository elsewhere. Replace the illustrative bounds with [your calibration bounds](REPRODUCING.md#calibration-and-alarms).
 
 ```rust
 use asr_gate_monitor::{ClipCategory, FourCategoryBounds, FourCategoryEProcess};
